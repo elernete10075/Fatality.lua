@@ -1,0 +1,78 @@
+local RageM = Window:AddMenu({
+    Name = "Rage",
+    Icon = "skull"
+})
+
+local AntiAimM = Window:AddMenu({
+    Name = "AntiAim",
+    Icon = "target"
+})
+
+local VisualsM = Window:AddMenu({
+    Name = "Visuals",
+    Icon = "eye"
+})
+
+local MiscM = Window:AddMenu({
+    Name = "Misc",
+    Icon = "settings"
+})
+
+local FunctionsM = Window:AddMenu({
+    Name = "Functions",
+    Icon = "code"
+})
+
+--Sections
+
+--Rage
+
+local Rage = RageM:AddSection({
+    Position = 'left', -- left , center , right
+    Name = "Rage"
+});
+
+local Other = RageM:AddSection({
+    Position = 'center', -- left , center , right
+    Name = "Other"
+});
+
+--AntiAim
+
+local AntiAim = AntiAimM:AddSection({
+    Position = 'left', -- left , center , right
+    Name = "Esp"
+});
+
+local FakeLag = AntiAimM:AddSection({
+    Position = 'center', -- left , center , right
+    Name = "Esp"
+});
+
+
+--Visuals
+
+local World = VisualsM:AddSection({
+    Position = 'left', -- left , center , right
+    Name = "World"
+});
+
+local Esp = VisualsM:AddSection({
+    Position = 'center', -- left , center , right
+    Name = "Esp"
+});
+
+--Misc
+
+local Humanoid = MiscM:AddSection({
+    Position = 'left', -- left , center , right
+    Name = "Humanoid"
+});
+
+
+--Functions
+
+local Functions = FunctionsM:AddSection({
+    Position = 'left', -- left , center , right
+    Name = "Functions"
+});
